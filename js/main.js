@@ -10,7 +10,7 @@ import { HomePageController } from "./controllers/HomePageController.js";
 import { GamePageController } from "./controllers/GamePageController.js";
 
 const page = document.body.dataset.page;
-const loader = new DataLoader(); // reads data/games.json and data/existing-games.json
+const loader = new DataLoader(); // reads data/games.json
 
 if (page === "home") new HomePageController(loader).init();
 if (page === "game") new GamePageController(loader).init();
