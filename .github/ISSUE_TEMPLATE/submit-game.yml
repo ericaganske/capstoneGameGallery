@@ -67,10 +67,10 @@ body:
     id: team
     attributes:
       label: "Team members"
-      description: "First and last names, separated by commas."
+      description: "Optional. First and last names, separated by commas. If you'd prefer your names not to appear on the gallery, just leave this blank."
       placeholder: "Jane Doe, John Smith"
     validations:
-      required: true
+      required: false
 
   - type: input
     id: tags

@@ -122,7 +122,7 @@ export function check(a) {
   if (!/^20\d\d$/.test(oneLine(a.year))) problems.push(`**Year** should be a year like 2026 (it says "${oneLine(a.year) || "nothing"}").`);
   const description = oneLine(a.description);
   if (description.length < 40 || description.length > 400) problems.push(`**Description** should be 40–400 characters (it has ${description.length}).`);
-  if (!oneLine(a.team)) problems.push("**Team members** is empty.");
+  // if (!oneLine(a.team)) problems.push("**Team members** is empty.");
   const tags = tagList(a.tags);
   if (tags.length < 1 || tags.length > 8) problems.push("**Tags** should be 1–8 words separated by commas.");
   if (!isLink(oneLine(a.url))) problems.push("**Game link** should be a full link starting with https://");
