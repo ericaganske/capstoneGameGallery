@@ -85,7 +85,7 @@ body:
     id: image
     attributes:
       label: "Cover picture"
-      description: "Optional. Drag a picture into this box, or paste a direct link to one. Without a picture, the category's stock picture is shown."
+      description: "Aspect ratio 3:4. Drag a picture into this box, or paste a direct link to one. Without a picture, the category's stock picture is shown."
     validations:
       required: false
 
