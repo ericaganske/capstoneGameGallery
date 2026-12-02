@@ -10,7 +10,7 @@ import { Game } from "../models/Game.js";
 import { Grouping } from "../models/Grouping.js";
 
 export class DataLoader {
-  constructor(files = ["data/games.json", "data/existing-games.json"]) {
+  constructor(files = ["data/games.json"]) {
     this.files = files;
   }
 
