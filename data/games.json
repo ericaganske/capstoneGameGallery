@@ -1,19 +1,5 @@
 [
   {
-    "title": "Fridge Sort",
-    "grouping": "Food & Agriculture",
-    "team": "Gallery Gals",
-    "semester": "Spring 2026",
-    "tags": [
-      "food",
-      "waste"
-    ],
-    "description": "Place all items correctly in the fridge! Quickly sort each food item into the right spot to keep it fresh longer and cut down on food waste.",
-    "image": "images/games/51-a4a1f34b69.jpg",
-    "url": "https://sp26-sust-init.onrender.com/Game2/index.html",
-    "issue": 51
-  },
-  {
     "title": "Test Game",
     "grouping": "Clean Energy & Climate",
     "team": "",
