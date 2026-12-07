@@ -1,7 +1,6 @@
 /* ==========================================================
    Sustainability Games Gallery — styles
-   Brand colors live here. Swap them for the official UST
-   values from University Marketing when we have them.
+   Brand colors live here. 
    ========================================================== */
 :root {
   --purple: #8348AD;
@@ -85,7 +84,8 @@ a { color: var(--purple); }
 .hero h1 {
   margin: 0; max-width: 10ch; line-height: 1.05; color: var(--white);
   font-weight: 500;
-  font-size: clamp(90px, 8vw, 84px);
+  /* font-size: clamp(90px, 8vw, 84px); */
+  font-size: clamp(40px, min(11vw, 14vh), 90px);   /* fits narrow phones and short (landscape) screens */
   text-shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
 }
 .hero p {
@@ -194,7 +194,26 @@ main { padding-block: 28px 56px; }
 .details { margin: 0; display: grid; gap: 4px; font-size: 15px; }
 .details dt { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-top: 8px; }
 .details dd { margin: 0; }
-@media (max-width: 720px) { .game-info { grid-template-columns: 1fr; } }
+/* @media (max-width: 720px) { .game-info { grid-template-columns: 1fr; } } */
+
+/* ---------- Short screens (phones turned sideways) ---------- */
+@media (max-height: 600px) {
+  .hero { min-height: auto; }
+  .hero .container { padding-block: 40px; }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  .hero { min-height: auto; }
+  .hero .container { padding-block: 56px 48px; }
+  .hero p { font-size: 18px; }
+  .toolbar { width: 100%; margin: 0; justify-content: stretch; }
+  .search { flex: 1 1 100%; }
+  .search input { font-size: 16px; }   /* 16px stops iPhone from zooming in when typing */
+  .select { flex: 1 1 100%; font-size: 15px; padding: 8px 12px; }
+}
+
+
 
 /* ---------- About page ---------- */
 .prose { max-width: 70ch; }
