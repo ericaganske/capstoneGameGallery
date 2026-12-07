@@ -160,7 +160,9 @@ main { padding-block: 28px 56px; }
 .card-body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card-title { margin: 0; font-size: 20px; font-weight: 600; color: var(--ink); }
 .card-meta { margin: -4px 0 0; font-size: 14px; color: var(--muted); }
-.card-desc { margin: 0; font-size: 15px; color: var(--muted); flex: 1; }
+/* .card-desc { margin: 0; font-size: 15px; color: var(--muted); flex: 1; } */
+.card-desc { margin: 0; font-size: 15px; color: var(--muted); flex: 1; overflow-wrap: anywhere; }
+.card-title, .game-head h1, .game-info p, .details dd { overflow-wrap: anywhere; }
 .card-link {
   align-self: flex-start; margin-top: 6px; font-size: 15px; font-weight: 500;
   color: var(--ink); text-decoration: none;
