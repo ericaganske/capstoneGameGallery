@@ -1,5 +1,21 @@
 [
   {
+    "title": "Fridge Sorting",
+    "grouping": "Food & Agriculture",
+    "team": "Joshua Choi, Martin Miller, Sean Marlow",
+    "semester": "Fall 2026",
+    "tags": [
+      "food",
+      "sorting",
+      "fridge",
+      "application"
+    ],
+    "description": "Learn how to properly sort your food in your specific fridge layout!",
+    "image": "images/games/53-208367e919.png",
+    "url": "https://fridge-sort-capstone-nrfxptq3qnle8z7wmbjshq.streamlit.app/",
+    "issue": 53
+  },
+  {
     "title": "Day in the Life",
     "grouping": "People & Social Sustainability",
     "team": "Amber Kraft, Kitty Marsh, Elijah Parkos, Branden Shaffa",
