@@ -235,3 +235,8 @@ main { padding-block: 28px 56px; }
   .card { transition: none; }
   .card:hover { transform: none; }
 }
+
+
+/* Big screens (e.g. Windows PCs at 100% scaling) */
+@media (min-width: 1800px) { body { zoom: 1.25; } }
+@media (min-width: 2300px) { body { zoom: 1.5; } }
