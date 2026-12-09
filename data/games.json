@@ -1,5 +1,21 @@
 [
   {
+    "title": "Trash Sort",
+    "grouping": "Waste & Circular Economy",
+    "team": "Garrison Finke, Jack Johnson, Stan Katane, Carson Logelin",
+    "semester": "Fall 2026",
+    "tags": [
+      "trash",
+      "recycling",
+      "compost",
+      "sorting"
+    ],
+    "description": "Sort the trash into the correct bin as it falls.",
+    "image": "images/games/54-0249669dd1.png",
+    "url": "https://garrison-finke.github.io/trash-sort/",
+    "issue": 54
+  },
+  {
     "title": "Fridge Sorting",
     "grouping": "Food & Agriculture",
     "team": "Joshua Choi, Martin Miller, Sean Marlow",
